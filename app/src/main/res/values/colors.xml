@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#FF7A45</color> <!-- Оранжевый -->
+    <color name="orange">#FF7A45</color> <!-- Оранжевый -->
+    <color name="primary_dark">#FF6B35</color>
+    <color name="background">#FFF5E6</color> <!-- Светло-оранжевый фон -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#2D2D2D</color>
+    <color name="light_orange">#FFE0C2</color>
+    <color name="dark_orange">#E67E22</color>
+
+</resources>

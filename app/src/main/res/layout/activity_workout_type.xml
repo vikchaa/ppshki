@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/background"
+    android:padding="16dp">
+
+    <!-- Кнопка Назад -->
+    <ImageButton
+        android:id="@+id/buttonBack"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/ic_back"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:contentDescription="Назад"
+        android:layout_marginStart="8dp"
+        android:layout_marginTop="16dp" />
+
+    <!-- Блок "Какая тренировка?" -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/rounded_card"
+        android:padding="16dp"
+        android:orientation="vertical"
+        android:layout_marginTop="16dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Какая тренировка?"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="@color/black"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginBottom="16dp" />
+
+        <!-- RadioGroup с вариантами -->
+        <RadioGroup
+            android:id="@+id/radioGroupWorkout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <RadioButton
+                android:id="@+id/radioCardio"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Кардио"
+                android:textSize="18sp"
+                android:textColor="@color/black"
+                android:button="@drawable/radio_button_selector"
+                android:paddingVertical="12dp"
+                android:layout_marginBottom="8dp" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="@color/primary_dark"
+                android:layout_marginHorizontal="8dp"
+                android:layout_marginBottom="8dp" />
+
+            <RadioButton
+                android:id="@+id/radioStrength"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Силовая"
+                android:textSize="18sp"
+                android:textColor="@color/black"
+                android:button="@drawable/radio_button_selector"
+                android:paddingVertical="12dp"
+                android:layout_marginBottom="8dp" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="@color/primary_dark"
+                android:layout_marginHorizontal="8dp"
+                android:layout_marginBottom="8dp" />
+
+            <RadioButton
+                android:id="@+id/radioOFP"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="ОФП"
+                android:textSize="18sp"
+                android:textColor="@color/black"
+                android:button="@drawable/radio_button_selector"
+                android:paddingVertical="12dp"
+                android:layout_marginBottom="8dp" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="@color/primary_dark"
+                android:layout_marginHorizontal="8dp"
+                android:layout_marginBottom="8dp" />
+
+            <RadioButton
+                android:id="@+id/radioStretching"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Растяжка"
+                android:textSize="18sp"
+                android:textColor="@color/black"
+                android:button="@drawable/radio_button_selector"
+                android:paddingVertical="12dp" />
+
+        </RadioGroup>
+
+    </LinearLayout>
+
+    <!-- Блок рекомендаций -->
+    <TextView
+        android:id="@+id/textRecommendationsTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Рекомендации к данной тренировке"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="@color/black"
+        android:layout_marginTop="24dp"
+        android:layout_marginBottom="8dp" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/primary_dark"
+        android:layout_marginBottom="16dp" />
+
+    <TextView
+        android:id="@+id/textRecommendations"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textSize="16sp"
+        android:textColor="@color/black"
+        android:lineSpacingExtra="4dp"
+        android:visibility="gone" />
+
+    <!-- Нижняя панель навигации -->
+    <com.google.android.material.bottomnavigation.BottomNavigationView
+        android:id="@+id/bottomNavigationView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom"
+        android:layout_marginTop="40dp"
+        android:background="@drawable/bottom_nav_background"
+        app:menu="@menu/bottom_nav_menu"
+        app:itemIconTint="@color/black"
+        app:itemTextColor="@color/black" />
+
+</LinearLayout>
